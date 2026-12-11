@@ -1,0 +1,81 @@
+‏<!DOCTYPE html>
+‏<html lang="ar" dir="rtl">
+‏<head>
+‏    <meta charset="UTF-8">
+‏    <title>كَلِمٌ مندثر</title>
+‏    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+‏    <link rel="stylesheet" href="style.css">
+‏</head>
+‏<body>
+‏    <header>
+‏        <h1>كَلِمٌ مندثر</h1>
+‏        <p class="subtitle">مختارات من روائع الشعر العربي الأصيل</p>
+ <a href="#about" style="display: inline-block; padding: 8px 18px; background-color: #6b1d2f; color: #fff; text-decoration: none; border-radius: 20px; font-weight: bold; margin-top: 10px;">عن المشروع</a>
+‏        <div class="controls">
+‏            <input type="text" id="searchInput" placeholder="ابحث باسم الشاعر أو القصيدة...">
+‏            <select id="poetFilter"><option value="الكل">جميع الشعراء</option></select>
+‏            <select id="eraFilter"><option value="الكل">جميع العصور</option></select>
+‏            <div class="filter-btns">
+‏                <button class="active" data-cat="الكل">الكل</button>
+‏                <button data-cat="فخر">فخر</button>
+‏                <button data-cat="حماسة">حماسة</button>
+‏                <button data-cat="غزل">غزل</button>
+                        <button data-cat="مدح">مدح</button>
+                         <button data-cat="هجاء">هجاء</button>
+                          <button data-cat="طبيعة">طبيعة</button>
+‏            </div>
+‏        </div>
+‏    </header>
+
+‏    <div class="main-container">
+‏        <main id="poemsContainer"></main>
+‏        <aside id="suggestedSidebar">
+‏            <div class="suggested-card">
+‏                <span class="badge">◈ مختارة اليوم ◈</span>
+‏                <h3 id="sugTitle"></h3>
+‏                <p id="sugPoet" class="meta"></p>
+‏                <p id="sugText" class="poem-text"></p>
+‏                <button class="action-btn" onclick="openModal('poet')">عن الشاعر</button>
+‏                <button class="action-btn" onclick="openModal('poem')">تفسير القصيدة</button>
+‏            </div>
+‏        </aside>
+‏    </div>
+<section id="about" class="about-section">
+    <h2>عن المشروع</h2>
+    <p>
+        مشروع <strong>كَلِمٌ مندثر</strong> هو منصة أدبية تعليمية تهدف إلى إحياء التراث الشعري العربي.
+        يتيح الموقع استكشاف الروائع الشعرية وتصنيفها حسب العصور والشعراء،
+        مع تقديم لمحات تاريخية وشروحات ميسرة تقرب الأدب من القارئ المعاصر.
+    </p>
+
+    <div class="stats-box">
+        <div>
+            <span class="stat-number">6</span>
+            <span class="stat-label">شعراء موثقين</span>
+        </div>
+        <div>
+            <span class="stat-number">9</span>
+            <span class="stat-label">قصائد مختارة</span>
+        </div>
+        <div>
+            <span class="stat-number">3</span>
+            <span class="stat-label">عصور أدبية</span>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>جميع الحقوق محفوظة © كَلِمٌ مندثر 2026</p>
+</footer>
+
+‏    <div id="modal" class="modal">
+‏        <div class="modal-content">
+‏            <h3 id="modalTitle"></h3>
+‏            <p id="modalBody"></p>
+‏            <button class="close-btn" onclick="closeModal()">إغلاق</button>
+‏        </div>
+‏    </div>
+
+‏    <script src="script.js"></script>
+‏</body>
+</html>
